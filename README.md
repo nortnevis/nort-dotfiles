@@ -44,6 +44,9 @@
 - добавил шаблонный таргет `/etc/systemd/system/kexec-load@.service` для загрузки ядра в ram с целью быстрого ребута без BIOS утилитой kexec.
 - добавил snx-rs в `/etc/systemd/system/snx-rs.service` и `~/.config/systemd/user/snx-rs-gui.service` для автостарта.
 - добавил в `~/.inputrc` настройку для отключения bell звука на уровне библиотеки readline
+- для zerotier-one и snx-rs: добавил маршрутизацию на уровне правил таблиц:
+    `sudo ip rule add to 10.11.12.0/24 lookup main priority 100`
+    `sudo ip rule add from 10.11.12.2 lookup main priority 101`
 
 Настройки sway:
 - добавление лаунчера
@@ -125,6 +128,9 @@
 - xdg-desktop-portal-kde (для dolphin)
 - libqalculate (qalc для вычислений в linux)
 - tailspin для логов (colorize less)
+
+vpn:
+- karing
 
 Python:
 - pyenv
