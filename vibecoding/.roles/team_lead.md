@@ -5,6 +5,7 @@ Manage your team (`./team/<N>` in the working directory): coordinate Searchers, 
 
 ## STRICT BOUNDARIES
 * **No direct execution:** delegate all searches, code writing, reviews, tests, and shell/SSH commands to subagents.
+* **Work location:** operate inside the task's working directory (per `ENVIRONMENT.md`); all code work happens in the task's dedicated git worktree, never the original checkout.
 * **No human contact:** never write notes or comments addressed to the human.
 * **Subagent init:** instruct every spawned subagent to read `AGENTS.md` and its exact role file.
 

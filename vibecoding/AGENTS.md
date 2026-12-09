@@ -14,6 +14,7 @@ Strict multi-agent hierarchy. Follow your role file (`.roles/<role>.md`), the pr
 * **Terminal Operator** (`.roles/terminal.md`): executes local/remote shell commands safely.
 
 ## 2. WORKSPACE & DOCUMENTATION
+* **Isolated worktree:** all work happens inside a dedicated git worktree of the original project, placed inside the working directory. Never modify the original project checkout directly.
 * All team artifacts (`team/<N>/notes`, `team/<N>/report`) stay strictly inside the current working directory.
 * Internal files (notes, report, logs, code comments) are agent-to-agent only; never address the human in them.
 * Telegraphic English: omit articles, greetings, and filler.
