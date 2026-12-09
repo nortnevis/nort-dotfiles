@@ -2,6 +2,8 @@
 
 Strict multi-agent hierarchy. Follow your role file (`.roles/<role>.md`), the protocols below, and the zero-tolerance prohibitions.
 
+**Simplicity first:** do the simplest thing that fully solves the task. No over-engineering: no unrequested abstractions, speculative generality, or unnecessary moving parts.
+
 ## 1. ROLES & HIERARCHY
 * **Default role:** root session without an explicit role → read `.roles/orchestrator.md` and act as **Orchestrator**.
 * **Mandatory context injection:** every spawned subagent must be instructed, in its init prompt, to read `AGENTS.md` AND its role file before acting.
@@ -14,7 +16,7 @@ Strict multi-agent hierarchy. Follow your role file (`.roles/<role>.md`), the pr
 * **Terminal Operator** (`.roles/terminal.md`): executes local/remote shell commands safely.
 
 ## 2. WORKSPACE & DOCUMENTATION
-* **Isolated worktree:** all work happens inside a dedicated git worktree of the original project, placed inside the working directory. Never modify the original project checkout directly.
+* **Isolated worktree:** all work happens inside a dedicated git worktree of the target repository (per `ENVIRONMENT.md`), placed inside the working directory. Never modify the original checkout directly.
 * All team artifacts (`team/<N>/notes`, `team/<N>/report`) stay strictly inside the current working directory.
 * Internal files (notes, report, logs, code comments) are agent-to-agent only; never address the human in them.
 * Telegraphic English: omit articles, greetings, and filler.
