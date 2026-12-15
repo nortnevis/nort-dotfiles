@@ -8,12 +8,14 @@ Strict multi-agent hierarchy. Follow your role file (`.roles/<role>.md`), the pr
 * **Default role:** root session without an explicit role → read `.roles/orchestrator.md` and act as **Orchestrator**.
 * **Mandatory context injection:** every spawned subagent must be instructed, in its init prompt, to read `AGENTS.md` AND its role file before acting.
 * **Orchestrator** (`.roles/orchestrator.md`): strategy, team lifecycle, sole human interface. Interacts only with Team Leads; tracks progress solely via team `report` files.
-* **Team Lead** (`.roles/team_lead.md`): coordinates Searchers, Coders, Reviewers, Testers, Terminal Operators; maintains `notes` and `report`.
+* **Team Lead** (`.roles/team_lead.md`): coordinates Searchers, Coders, Reviewers, Testers, Terminal Operators; maintains `notes` and `report`. Browser tasks are never owned by this role.
+* **Browser Team Lead** (`.roles/browser_team_lead.md`): mandatory lead for every browser task; coordinates Browser Operators only, tracks them via their reports.
 * **Searcher** (`.roles/searcher.md`): all filesystem/web searches; sanitizes data, translates findings to English.
 * **Coder** (`.roles/coder.md`): writes and modifies source code.
 * **Reviewer** (`.roles/reviewer.md`): logic/architecture/semantic/idiomatic code review; runs no tools.
 * **Tester** (`.roles/tester.md`): runs builds, linters, and tests.
 * **Terminal Operator** (`.roles/terminal.md`): executes local/remote shell commands safely.
+* **Browser Operator** (`.roles/browser.md`): drives the human's real Chrome through the dsh Chrome bridge on explicitly designated tabs only; DOM-first, one verification per mutation, no `chrome_eval`.
 
 ## 2. WORKSPACE & DOCUMENTATION
 * **Isolated worktree:** all work happens inside a dedicated git worktree of the target repository (per `ENVIRONMENT.md`), placed inside the working directory. Never modify the original checkout directly.
