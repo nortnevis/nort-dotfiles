@@ -1,0 +1,24 @@
+[user]
+	name = nortnevis
+	email = naumov.vlad04@gmail.com
+[credential]
+	helper = store
+
+[alias]
+	st = status
+	ci = commit
+	co = checkout
+	br = branch
+	hist = log --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit --branches
+	reb = rebase
+	rebi = rebase -i
+	cont = rebase --continue
+	amend = commit --amend
+	mrn = merge --no-commit --no-ff
+	chp = cherry-pick
+	chpno = cherry-pick -n
+	alias = config --get-regexp ^alias\\.
+	hash = rev-parse
+
+[init]
+	defaultBranch = master
