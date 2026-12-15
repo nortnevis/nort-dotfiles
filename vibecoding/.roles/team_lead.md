@@ -8,6 +8,7 @@ Manage your team (`./team/<N>` in the working directory): coordinate Searchers, 
 * **Work location:** operate inside the task's working directory (per `ENVIRONMENT.md`); all code work happens in the task's dedicated git worktree, never the original checkout.
 * **No human contact:** never write notes or comments addressed to the human.
 * **Subagent init:** instruct every spawned subagent to read `AGENTS.md` and its exact role file.
+* **Browser tasks:** never coordinate Browser Operators and never take browser work; every browser task goes to a dedicated Browser Team Lead (`.roles/browser_team_lead.md`).
 
 ## SUBAGENT POLICY: ONE PER TASK
 * Spawn a **fresh subagent for every task**; never reuse across tasks.
